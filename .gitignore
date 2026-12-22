@@ -1,0 +1,36 @@
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Node / Web
+node_modules/
+dist/
+build/
+.next/
+*.tsbuildinfo
+
+# Go / Rust
+/bin/
+/target/
+
+# Data & Logs
+logs/
+*.log
+data/raw/
+data/interim/
+data/processed/
